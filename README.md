@@ -1,6 +1,5 @@
 # Komorebi-yasb-whkd
 An Arch-inspired Windows desktop setup featuring tiling window management, multi-monitor workspaces, YASB bars, keyboard shortcuts, and Raycast integration.
-<img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/67228529-fea1-4b51-b64e-203a5ee8adb5" />
 <img width="3840" height="971" alt="image" src="https://github.com/user-attachments/assets/fdce5942-26a3-424b-9d32-a8379d698e60" />
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/fcb39175-2229-4909-97f9-957942437bc2" />
 <img width="3840" height="2160" alt="image" src="https://github.com/user-attachments/assets/44d3499e-2d20-4aa3-873a-77fce9022991" />
